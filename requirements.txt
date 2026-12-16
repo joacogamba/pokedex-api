@@ -1,0 +1,6 @@
+fastapi[standard]
+pytest
+coverage
+alembic
+sqlmodel
+sqlalchemy
